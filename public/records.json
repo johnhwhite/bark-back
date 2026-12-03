@@ -1,0 +1,257 @@
+[
+  {
+    "id": "31c1d7e6-d31b-4754-a33d-31559ca8f4aa",
+    "createdAt": "2025-04-04T09:06:38.614Z",
+    "updatedAt": "2025-05-21T09:06:38.614Z",
+    "name": "Badger",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2025-02-10T09:06:38.614Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Badger",
+        "url": "https://johnhwhite.github.io/bark-back/images/Badger.png"
+      }
+    ]
+  },
+  {
+    "id": "aec54d4b-df45-42b4-94ad-2448fdc77441",
+    "createdAt": "2025-01-06T09:06:38.618Z",
+    "updatedAt": "2025-01-27T09:06:38.618Z",
+    "name": "Bailey",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2024-10-28T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Bailey",
+        "url": "https://johnhwhite.github.io/bark-back/images/Bailey.png"
+      }
+    ]
+  },
+  {
+    "id": "c4428f1a-f067-43bd-a4a5-718f553d1df2",
+    "createdAt": "2023-05-26T09:06:38.618Z",
+    "updatedAt": "2023-06-07T09:06:38.618Z",
+    "name": "Bear",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2023-03-07T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Bear",
+        "url": "https://johnhwhite.github.io/bark-back/images/Bear.png"
+      }
+    ]
+  },
+  {
+    "id": "b43ca6b1-a2df-4e1f-beb2-532e2038feed",
+    "createdAt": "2025-03-27T09:06:38.618Z",
+    "updatedAt": "2025-05-30T09:06:38.618Z",
+    "name": "Bella",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2025-02-20T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Bella",
+        "url": "https://johnhwhite.github.io/bark-back/images/Bella.png"
+      }
+    ]
+  },
+  {
+    "id": "688c51b1-0221-447e-8b25-580bb1469ded",
+    "createdAt": "2025-05-01T09:06:38.618Z",
+    "updatedAt": "2025-06-16T09:06:38.618Z",
+    "name": "Buddy",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2025-03-10T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Buddy",
+        "url": "https://johnhwhite.github.io/bark-back/images/Buddy.png"
+      }
+    ]
+  },
+  {
+    "id": "416405b1-c2fb-43ec-8554-f057da9c1f5e",
+    "createdAt": "2023-10-14T09:06:38.618Z",
+    "updatedAt": "2023-12-22T09:06:38.618Z",
+    "name": "Charlie",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2023-09-14T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Charlie",
+        "url": "https://johnhwhite.github.io/bark-back/images/Charlie.png"
+      }
+    ]
+  },
+  {
+    "id": "016ff6f7-c68e-4fae-b604-4b46d60531ef",
+    "createdAt": "2023-08-21T09:06:38.618Z",
+    "updatedAt": "2023-10-26T09:06:38.618Z",
+    "name": "Daisy",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2023-07-19T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Daisy",
+        "url": "https://johnhwhite.github.io/bark-back/images/Daisy.png"
+      }
+    ]
+  },
+  {
+    "id": "34816ae4-3fe2-44dd-9d35-75b4e2b0376f",
+    "createdAt": "2023-12-16T09:06:38.618Z",
+    "updatedAt": "2024-03-15T09:06:38.618Z",
+    "name": "Duke",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2023-12-11T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Duke",
+        "url": "https://johnhwhite.github.io/bark-back/images/Duke.png"
+      }
+    ]
+  },
+  {
+    "id": "ab4a77ff-5b75-4186-8078-5db487f34c2e",
+    "createdAt": "2023-02-09T09:06:38.618Z",
+    "updatedAt": "2023-04-13T09:06:38.618Z",
+    "name": "Lola",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2023-01-13T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Lola",
+        "url": "https://johnhwhite.github.io/bark-back/images/Lola.png"
+      }
+    ]
+  },
+  {
+    "id": "11c5daa8-ca2b-4e2d-9e06-46c8a2855fb3",
+    "createdAt": "2025-07-03T09:06:38.618Z",
+    "updatedAt": "2025-08-13T09:06:38.618Z",
+    "name": "Lucy",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2025-05-05T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Lucy",
+        "url": "https://johnhwhite.github.io/bark-back/images/Lucy.png"
+      }
+    ]
+  },
+  {
+    "id": "0ddeeea4-f211-4ac0-9c34-0b3ba2fa37b3",
+    "createdAt": "2024-12-06T09:06:38.618Z",
+    "updatedAt": "2025-01-12T09:06:38.618Z",
+    "name": "Luna",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2024-10-12T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": true,
+    "images": [
+      {
+        "alt": "Luna",
+        "url": "https://johnhwhite.github.io/bark-back/images/Luna.png"
+      }
+    ]
+  },
+  {
+    "id": "616f98b0-52ee-4306-b598-cf3b7bf4eb24",
+    "createdAt": "2023-02-22T09:06:38.618Z",
+    "updatedAt": "2023-05-21T09:06:38.618Z",
+    "name": "Maggie",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2023-02-17T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Maggie",
+        "url": "https://johnhwhite.github.io/bark-back/images/Maggie.png"
+      }
+    ]
+  },
+  {
+    "id": "93fc3d61-d162-4465-a98b-26aa3f23a563",
+    "createdAt": "2024-02-20T09:06:38.618Z",
+    "updatedAt": "2024-05-11T09:06:38.618Z",
+    "name": "Max",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2024-02-07T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": true,
+    "images": [
+      {
+        "alt": "Max",
+        "url": "https://johnhwhite.github.io/bark-back/images/Max.png"
+      }
+    ]
+  },
+  {
+    "id": "e8783a29-6d70-48da-ab79-5b237f79ff39",
+    "createdAt": "2024-10-05T09:06:38.618Z",
+    "updatedAt": "2024-11-07T09:06:38.618Z",
+    "name": "Molly",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2024-08-02T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Molly",
+        "url": "https://johnhwhite.github.io/bark-back/images/Molly.png"
+      }
+    ]
+  },
+  {
+    "id": "d04cbf45-2d79-4a2e-bdcf-cb544cbd5173",
+    "createdAt": "2024-09-09T09:06:38.618Z",
+    "updatedAt": "2024-11-05T09:06:38.618Z",
+    "name": "Sadie",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2024-08-04T09:06:38.618Z",
+    "breed": "Mixed",
+    "needsAttention": true,
+    "images": [
+      {
+        "alt": "Sadie",
+        "url": "https://johnhwhite.github.io/bark-back/images/Sadie.png"
+      }
+    ]
+  }
+]
